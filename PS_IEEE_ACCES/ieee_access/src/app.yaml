@@ -1,0 +1,3 @@
+domain_path: C:\Users\canbo\Work_Items\TEZ_Q1\PS_IEEE_ACCES\platform\export\platform\sw\standalone_ps7_cortexa9_0
+app_src_dir: C:\Xilinx\Vitis\2024.1\data\embeddedsw\lib\sw_apps\hello_world
+template: hello_world
